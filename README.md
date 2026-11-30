@@ -23,7 +23,10 @@ First create your own copy of this repository:
 
 1. On GitHub, click **Use this template**, then **Create a new repository**. Make it **private**.
 2. In your repository, go to **Settings**, then **Collaborators**, and add these users:
-   `gordonlau-work`, `DHW323` and `horcsafr`.
+   - [gordonlau-work](https://github.com/gordonlau-work)
+   - [gybencefrw](https://github.com/gybencefrw)
+   - [horcsafr](https://github.com/horcsafr)
+   - [zzsila](https://github.com/zzsila)
 3. Clone your repository.
 
 You need Node 22 or later and pnpm.
