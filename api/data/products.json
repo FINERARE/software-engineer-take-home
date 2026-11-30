@@ -1,0 +1,132 @@
+[
+  {
+    "_id": "p01",
+    "createdAt": "2025-03-01T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-01T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Rouge Aurore",
+    "producer": "Domaine Aurore",
+    "vintage": 2019
+  },
+  {
+    "_id": "p02",
+    "createdAt": "2025-03-02T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-02T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Grand Cru Lune",
+    "producer": "Chateau Lune",
+    "vintage": 2016
+  },
+  {
+    "_id": "p03",
+    "createdAt": "2025-03-03T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-03T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Reserva Sol",
+    "producer": "Bodega Sol",
+    "vintage": 2020
+  },
+  {
+    "_id": "p04",
+    "createdAt": "2025-03-04T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-04T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Riesling Berg",
+    "producer": "Weingut Berg",
+    "vintage": 2017
+  },
+  {
+    "_id": "p05",
+    "createdAt": "2025-03-05T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-05T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Riserva Mare",
+    "producer": "Cantina Mare",
+    "vintage": 2015
+  },
+  {
+    "_id": "p06",
+    "createdAt": "2025-03-06T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-06T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Blanc Brume",
+    "producer": "Domaine Brume",
+    "vintage": 2021
+  },
+  {
+    "_id": "p07",
+    "createdAt": "2025-03-07T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-07T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Tinto Vale",
+    "producer": "Quinta Vale",
+    "vintage": 2018
+  },
+  {
+    "_id": "p08",
+    "createdAt": "2025-03-08T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-08T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Clos Vieux",
+    "producer": "Clos Vieux",
+    "vintage": 2012
+  },
+  {
+    "_id": "p09",
+    "createdAt": "2025-03-09T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-09T14:30:00.000Z",
+    "deletedAt": "2025-09-10T08:30:00.000Z",
+    "name": "Bianco Nord",
+    "producer": "Tenuta Nord",
+    "vintage": 2022
+  },
+  {
+    "_id": "p10",
+    "createdAt": "2025-03-10T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-10T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Brut Fiore",
+    "producer": "Estate Fiore",
+    "vintage": null
+  }
+]

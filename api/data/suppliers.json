@@ -1,0 +1,106 @@
+[
+  {
+    "_id": "s01",
+    "createdAt": "2025-03-11T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-11T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Alpha Wines",
+    "tier": 0,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s02",
+    "createdAt": "2025-03-12T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-12T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Beta Cellars",
+    "tier": 1,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s03",
+    "createdAt": "2025-03-13T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-13T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Gamma Imports",
+    "tier": 1,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s04",
+    "createdAt": "2025-03-14T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-14T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Delta Trading",
+    "tier": 2,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s05",
+    "createdAt": "2025-03-15T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-15T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Epsilon Wine Merchants",
+    "tier": null,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s06",
+    "createdAt": "2025-03-16T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-16T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Zeta Wines",
+    "tier": 0,
+    "status": "STOPPED"
+  },
+  {
+    "_id": "s07",
+    "createdAt": "2025-03-17T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-17T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Theta Alpine",
+    "tier": 1,
+    "status": "ACTIVE"
+  },
+  {
+    "_id": "s08",
+    "createdAt": "2025-03-18T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-18T14:30:00.000Z",
+    "deletedAt": "2025-09-10T08:30:00.000Z",
+    "name": "Iota Wines",
+    "tier": 0,
+    "status": "ACTIVE"
+  }
+]

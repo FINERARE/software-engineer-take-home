@@ -1,0 +1,614 @@
+[
+  {
+    "_id": "i001",
+    "createdAt": "2025-03-23T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-23T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p01",
+    "supplierId": "s01",
+    "customerId": null,
+    "entity": null,
+    "quantity": 24,
+    "cost": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i002",
+    "createdAt": "2025-03-24T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-24T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p01",
+    "supplierId": "s02",
+    "customerId": null,
+    "entity": null,
+    "quantity": 12,
+    "cost": {
+      "amount": 105,
+      "currencyCode": "EUR"
+    },
+    "margin": 5,
+    "disabled": false
+  },
+  {
+    "_id": "i003",
+    "createdAt": "2025-03-25T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-25T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p01",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 60,
+    "cost": {
+      "amount": 98,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i004",
+    "createdAt": "2025-03-26T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-26T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p01",
+    "supplierId": "s05",
+    "customerId": null,
+    "entity": null,
+    "quantity": 6,
+    "cost": {
+      "amount": 80,
+      "currencyCode": "GBP"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i005",
+    "createdAt": "2025-03-27T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-27T14:30:00.000Z",
+    "deletedAt": "2025-09-10T08:30:00.000Z",
+    "productId": "p01",
+    "supplierId": "s01",
+    "customerId": null,
+    "entity": null,
+    "quantity": 10,
+    "cost": {
+      "amount": 90,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i006",
+    "createdAt": "2025-03-01T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-01T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p02",
+    "supplierId": "s02",
+    "customerId": null,
+    "entity": null,
+    "quantity": 10,
+    "cost": {
+      "amount": 86,
+      "currencyCode": "GBP"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i007",
+    "createdAt": "2025-03-02T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-02T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p02",
+    "supplierId": "s03",
+    "customerId": null,
+    "entity": null,
+    "quantity": 10,
+    "cost": {
+      "amount": 100,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i008",
+    "createdAt": "2025-03-03T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-03T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p02",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 5,
+    "cost": {
+      "amount": 95,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i009",
+    "createdAt": "2025-03-04T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-04T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p03",
+    "supplierId": "s06",
+    "customerId": null,
+    "entity": null,
+    "quantity": 12,
+    "cost": {
+      "amount": 40,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i010",
+    "createdAt": "2025-03-05T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-05T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p03",
+    "supplierId": "s01",
+    "customerId": null,
+    "entity": null,
+    "quantity": 0,
+    "cost": {
+      "amount": 45,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i011",
+    "createdAt": "2025-03-06T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-06T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p03",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 30,
+    "cost": {
+      "amount": 42,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": true
+  },
+  {
+    "_id": "i012",
+    "createdAt": "2025-03-07T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-07T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p04",
+    "supplierId": "s07",
+    "customerId": null,
+    "entity": null,
+    "quantity": 8,
+    "cost": {
+      "amount": 150,
+      "currencyCode": "CHF"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i013",
+    "createdAt": "2025-03-08T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-08T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p04",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 8,
+    "cost": {
+      "amount": 160,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i014",
+    "createdAt": "2025-03-09T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-09T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p05",
+    "supplierId": "s01",
+    "customerId": null,
+    "entity": null,
+    "quantity": 6,
+    "cost": {
+      "amount": 200,
+      "currencyCode": "EUR"
+    },
+    "margin": 100,
+    "disabled": false
+  },
+  {
+    "_id": "i015",
+    "createdAt": "2025-03-10T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-10T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p05",
+    "supplierId": "s02",
+    "customerId": null,
+    "entity": null,
+    "quantity": 6,
+    "cost": {
+      "amount": 210,
+      "currencyCode": "EUR"
+    },
+    "margin": -20,
+    "disabled": false
+  },
+  {
+    "_id": "i016",
+    "createdAt": "2025-03-11T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-11T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p05",
+    "supplierId": "s05",
+    "customerId": null,
+    "entity": null,
+    "quantity": 6,
+    "cost": {
+      "amount": 190,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i017",
+    "createdAt": "2025-03-12T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-12T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p06",
+    "supplierId": null,
+    "customerId": "c01",
+    "entity": "UK",
+    "quantity": 3,
+    "cost": null,
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i018",
+    "createdAt": "2025-03-13T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-13T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p06",
+    "supplierId": null,
+    "customerId": "c01",
+    "entity": null,
+    "quantity": 1,
+    "cost": null,
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i019",
+    "createdAt": "2025-03-14T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-14T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p07",
+    "supplierId": "s03",
+    "customerId": null,
+    "entity": null,
+    "quantity": 20,
+    "cost": {
+      "amount": 60,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i020",
+    "createdAt": "2025-03-15T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-15T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p07",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 20,
+    "cost": {
+      "amount": 58,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i021",
+    "createdAt": "2025-03-16T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-16T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p07",
+    "supplierId": null,
+    "customerId": "c02",
+    "entity": "UK",
+    "quantity": 2,
+    "cost": null,
+    "margin": 10,
+    "disabled": false
+  },
+  {
+    "_id": "i022",
+    "createdAt": "2025-03-17T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-17T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p07",
+    "supplierId": null,
+    "customerId": "c03",
+    "entity": "US",
+    "quantity": 4,
+    "cost": null,
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i023",
+    "createdAt": "2025-03-18T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-18T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p07",
+    "supplierId": null,
+    "customerId": "c04",
+    "entity": "US",
+    "quantity": 1,
+    "cost": null,
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i024",
+    "createdAt": "2025-03-19T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-19T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p08",
+    "supplierId": "s08",
+    "customerId": null,
+    "entity": null,
+    "quantity": 2,
+    "cost": {
+      "amount": 300,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i025",
+    "createdAt": "2025-03-20T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-20T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p08",
+    "supplierId": "s02",
+    "customerId": null,
+    "entity": null,
+    "quantity": 2,
+    "cost": {
+      "amount": 330,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i026",
+    "createdAt": "2025-03-21T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-21T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p08",
+    "supplierId": "s04",
+    "customerId": null,
+    "entity": null,
+    "quantity": 2,
+    "cost": {
+      "amount": 310,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i027",
+    "createdAt": "2025-03-22T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-22T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p09",
+    "supplierId": "s01",
+    "customerId": null,
+    "entity": null,
+    "quantity": 100,
+    "cost": {
+      "amount": 25,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i028",
+    "createdAt": "2025-03-23T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-23T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p10",
+    "supplierId": "s05",
+    "customerId": null,
+    "entity": null,
+    "quantity": 50,
+    "cost": {
+      "amount": 15,
+      "currencyCode": "EUR"
+    },
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i029",
+    "createdAt": "2025-03-24T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-24T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p10",
+    "supplierId": "s05",
+    "customerId": null,
+    "entity": null,
+    "quantity": 50,
+    "cost": null,
+    "margin": null,
+    "disabled": false
+  },
+  {
+    "_id": "i030",
+    "createdAt": "2025-03-25T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-25T14:30:00.000Z",
+    "deletedAt": null,
+    "productId": "p10",
+    "supplierId": "s05",
+    "customerId": null,
+    "entity": null,
+    "quantity": 0,
+    "cost": {
+      "amount": 15,
+      "currencyCode": "GBP"
+    },
+    "margin": null,
+    "disabled": false
+  }
+]

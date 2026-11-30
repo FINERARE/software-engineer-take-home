@@ -1,0 +1,46 @@
+[
+  {
+    "_id": "c01",
+    "createdAt": "2025-03-19T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-19T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Harlow Private Cellar"
+  },
+  {
+    "_id": "c02",
+    "createdAt": "2025-03-20T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-20T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Marsh & Co"
+  },
+  {
+    "_id": "c03",
+    "createdAt": "2025-03-21T10:00:00.000Z",
+    "createdBy": {
+      "id": "seed",
+      "name": "Seed"
+    },
+    "updatedAt": "2025-06-21T14:30:00.000Z",
+    "deletedAt": null,
+    "name": "Tilden Collection"
+  },
+  {
+    "_id": "c04",
+    "createdAt": "2025-03-22T10:00:00.000Z",
+    "createdBy": {
+      "id": "alex@example.com",
+      "name": "Alex"
+    },
+    "updatedAt": "2025-06-22T14:30:00.000Z",
+    "deletedAt": "2025-09-10T08:30:00.000Z",
+    "name": "Old Quay Wines"
+  }
+]
