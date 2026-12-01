@@ -8,7 +8,8 @@ decide, and how you explain it.
 
 ## Ground rules
 
-- **Time:** spend no more than 5 hours. A smaller scope done well is better than a larger one.
+- **Time:** we expect this to take 3 to 4 hours. Please spend no more than 4. A smaller scope
+  done well is better than a larger one.
   If you run out of time, stop and tell us what is missing.
 - **LLMs are allowed.** Include the prompts you used in a `PROMPTS.md` file. You should be
   able to explain every part of your solution.
@@ -97,13 +98,7 @@ The end result is a working API and user interface:
 3. **User interface.** The table in the frontend shows those prices per entity and marks the
    market maker.
 4. **Prices stay current.** Prices must always reflect the current data.
-5. **Tests** for the pricing logic and the import.
-
-If you finish early, pick **one** of these:
-
-- Let a product have a manually chosen market maker.
-- Let a supplier item have a fixed price, with the margin calculated from it instead.
-- Flag items whose published price is below their cost.
+5. **Tests** for the pricing logic.
 
 ## What you can change
 
