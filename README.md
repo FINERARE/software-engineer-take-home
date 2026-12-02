@@ -8,13 +8,12 @@ decide, and how you explain it.
 
 ## Ground rules
 
-- **Time:** we expect this to take 3 to 4 hours. Please spend no more than 4. A smaller scope
-  done well is better than a larger one.
-  If you run out of time, stop and tell us what is missing.
+- **Time:** we expect this to take 2 to 3 hours. Please spend no more than 3. A smaller scope
+  done well is better than a larger one. If you run out of time, stop and tell us what is missing.
 - **LLMs are allowed.** Include the prompts you used in a `PROMPTS.md` file. You should be
   able to explain every part of your solution.
-- **Stack:** React (frontend) and Node.js with Express (API), in TypeScript. You can add libraries.
-  Structure the code however you think is best.
+- **Stack:** Node.js with Express, in TypeScript. You can add libraries. Structure the code
+  however you think is best. The repo also has a small React frontend, which we use in the interview.
 - **Where the rules below don't cover a situation, decide for yourself** and write the decision
   in `NOTES.md`.
 
@@ -36,6 +35,8 @@ You need Node 22 or later and pnpm.
 cd api && pnpm install && pnpm dev          # http://localhost:3000
 cd frontend && pnpm install && pnpm dev     # Vite, proxies /api to the API
 ```
+
+You don't need to change the frontend for this task. We will use it in the interview, so please make sure it runs.
 
 Run the tests with `pnpm test` in either folder.
 
@@ -86,7 +87,7 @@ market maker.
 
 ## What to build
 
-The end result is a working API and user interface:
+The end result is a working API:
 
 1. **Import API.** Build `POST /api/catalogue-items/import`, which accepts pricing data from a
    supplier: a list of rows, each with a product, a supplier, a cost and a quantity. It creates the
@@ -95,10 +96,8 @@ The end result is a working API and user interface:
 2. **Pricing.** `GET /api/catalogue-items` returns, with each item, its published price in every
    entity it is sold in, and whether it is the market maker. You may want to add fields to the
    models to hold the results. The shape is up to you.
-3. **User interface.** The table in the frontend shows those prices per entity and marks the
-   market maker.
-4. **Prices stay current.** Prices must always reflect the current data.
-5. **Tests** for the pricing logic.
+3. **Prices stay current.** Prices must always reflect the current data.
+4. **Tests** for the pricing logic.
 
 ## What you can change
 
